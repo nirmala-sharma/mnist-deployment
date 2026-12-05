@@ -61,7 +61,7 @@ The CNN achieves roughly 4x fewer mistakes compared to the baseline FCN.
 - **Model:** PyTorch, torchvision
 - **Backend:** Flask (Python)
 - **Frontend:** HTML, CSS, JavaScript (Canvas API)
-- **Deployment:** Railway.app
+- **Deployment:** Heroku
 - **Dataset:** MNIST (60,000 training images, 10,000 test images)
 
 ---
